@@ -1,0 +1,17 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #09090B;
+    --surface: #18181B;
+    --stroke: #27272A;
+    --txt-prim: #F4F4F5;
+    --txt-sec: #A1A1AA;
+
+    --brand-grad: ;
+    --brand-prim: #F7B733;
+    --brand-sec: #FC4A1A;
+}
