@@ -1,0 +1,31 @@
+#mobile {
+    background: url(../assets/icons/ilustration.svg) top/cover;
+    margin-top: 5rem;
+}
+
+@media (width >= 80em) {
+    #mobile {
+        display: none;
+    }
+}
+
+section {
+    & header {
+        & strong {
+            display: block;
+            font: var(--font-md) var(--fs-smal)/100% var(--font);
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--brand-prim);
+        }
+
+        & h2 {
+            margin-top: 0.5rem;
+        }
+    }
+
+    & p {
+        margin-top: 0.5rem;
+        color: var(--txt-sec);
+    }
+}
