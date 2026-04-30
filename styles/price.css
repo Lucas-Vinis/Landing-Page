@@ -1,0 +1,59 @@
+#prices {
+
+    --font-price: 2rem;
+
+    & header {
+        text-align: center;
+    }
+
+    & .cards {
+        margin-top: 2rem;
+    }
+
+    & h3 {
+        font-size: 1.25rem;
+        margin-top: 0;
+    }
+
+    & .card p {
+        margin-top: 0.25rem;
+    }
+
+    & zin-price {
+        display: block;
+        padding-block: 1.5rem;
+        font: var(--font-bold) var(--font-price)/1.2 var(--font);
+    }
+
+    & zin-price small {
+        font: var(--font-base) 1rem/1.25 var(--font);
+        color: var(--txt-sec);
+    }
+
+    & span {
+        display: block;
+        padding-block: 1.5rem;
+        font-size: 0.875rem;
+        color: var(--txt-sec);
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    & .separator {
+        height: 1px;
+        margin-block: 2rem;
+        background: radial-gradient(var(--txt-sec), var(--surface) 70%);
+    }
+
+    @media (width >=80em) {
+
+        --font-price: 2.5rem;
+
+        & header {
+            max-width: 50rem;
+            margin-inline: auto;
+        }
+    }
+}

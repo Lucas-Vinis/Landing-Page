@@ -21,7 +21,7 @@
     --btn-color: var(--surface);
     -webkit-background-clip: initial;
     background-clip: initial;
-    color: var(--btn-color);
+    color: var(--btn-bg-color);
 }
 
 
@@ -52,7 +52,7 @@
 
     &::after {
         content: attr(aria-label);
-        background-color: var(--btn-bg-color);
+        background: var(--btn-bg-color);
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
